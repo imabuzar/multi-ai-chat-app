@@ -1,5 +1,5 @@
 {
-  "name": "muti-ai-chat-app",
+  "name": "multi-ai-chat-app",
   "version": "1.0.0",
   "description": "Chat with AI with your own defined personas",
   "main": "src/server.js",
